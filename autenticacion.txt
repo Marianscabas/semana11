@@ -1,0 +1,21 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                         AUTENTICACIÓN - SEMANA 11                      ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[LOGIN]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El login es el proceso mediante el cual una aplicación identifica a un usuario antes de darle acceso a ciertas funciones, generalmente pidiendo un usuario y una contraseña. Gracias a esto, el sistema puede saber quién está interactuando con la plataforma y qué permisos tiene.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[RUTAS PROTEGIDAS]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Algunas rutas deben estar protegidas porque pueden contener información privada, registros internos o acciones sensibles, como eliminar una causa o ver datos de otros usuarios. Si estas rutas estuvieran abiertas a cualquier persona, se pondría en riesgo la seguridad y la confianza de la comunidad en la plataforma.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[DATOS SENSIBLES]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Por esta razón, no se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni ningún otro dato sensible de los usuarios o de la comunidad.

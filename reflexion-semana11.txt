@@ -1,0 +1,21 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                        REFLEXIÓN - SEMANA 11                          ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[INTRODUCCIÓN]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Una plataforma tecnológica que promueve la participación ciudadana debe tener base de datos, autenticación y protección de la información porque estos tres elementos son la base de su funcionamiento seguro y confiable. La base de datos permite guardar de forma organizada las causas, los apoyos y los usuarios, evitando que la información se pierda o quede dispersa en distintos lugares.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[AUTENTICACIÓN]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La autenticación es fundamental porque permite identificar quién está usando la plataforma y controlar que solo las personas autorizadas puedan realizar ciertas acciones, como crear, editar o eliminar información. Sin esto, cualquier persona podría modificar datos sin control, lo cual afectaría la confianza de la comunidad.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[PROTECCIÓN DE LA INFORMACIÓN]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Finalmente, la protección de la información es esencial porque una plataforma ciudadana maneja datos que pueden ser sensibles, como identidades o participación en ciertas causas. Si esta información no se protege adecuadamente, se pueden generar riesgos de privacidad, exposición indebida o incluso poner en peligro a las personas involucradas. Por eso, una plataforma sólida no solo debe funcionar bien, sino también cuidar a quienes la usan.

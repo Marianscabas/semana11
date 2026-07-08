@@ -1,0 +1,27 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                           INTERFAZ - SEMANA 11                         ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[CREACIÓN DE CAUSAS]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La interfaz de la plataforma tendría una sección para crear una nueva causa comunitaria, con un formulario que incluya título, descripción y fecha.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[LISTA DE CAUSAS]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+También tendría una vista principal con la lista de causas disponibles, para que los usuarios puedan leerlas y conocer en qué consiste cada una.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[APOYO A CAUSAS]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Cada causa mostraría un botón de apoyo, que permitiría a los usuarios registrar su respaldo con un solo clic, y un contador de apoyos que muestre cuántas personas han apoyado esa causa hasta el momento.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[CLARIDAD Y PRIVACIDAD]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La interfaz debe ser clara, sencilla y fácil de usar para cualquier persona de la comunidad, y en ningún momento debe mostrar información privada de los usuarios, como su correo, teléfono o datos personales.

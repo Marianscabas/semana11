@@ -1,0 +1,42 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                         MODELO DE DATOS - SEMANA 11                   ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[ENTIDAD: CAUSA]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Campos principales:
+• id
+• titulo
+• descripcion
+• fecha
+
+Proposito:
+Guardar las causas comunitarias que seran visibles en la plataforma, para que los ciudadanos puedan conocerlas y apoyarlas.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[ENTIDAD: APOYO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Campos principales:
+• id
+• causa_id
+• usuario
+• fecha
+
+Proposito:
+Registrar los apoyos que recibe cada causa, permitiendo hacer seguimiento a la participacion de la comunidad sin exponer datos sensibles.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[ENTIDAD: USUARIO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Campos principales:
+• id
+• nombre_usuario
+• correo
+• contrasena_encriptada
+
+Proposito:
+Identificar a las personas que interactuan con la plataforma y controlar el acceso a las funciones que requieren autenticacion.
